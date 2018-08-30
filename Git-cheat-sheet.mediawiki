@@ -1,3 +1,5 @@
+== Installing Git ==
+
 Install Git from [http://git-scm.com/download git-scm.com]. Before committing your changes, remember to set your user name and email
 
  $ git config --global user.name "<var>Firstname Lastname</var>"
